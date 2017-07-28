@@ -1,6 +1,6 @@
 Wie sieht es nun in der Realität aus? Ich habe die Signal direkt am Ausgang mit meinem Oszi ausgemessen.
 # Z9001
-Vorton/Trennzeichen Periodendauer 1,750ms (571Hz) -> (laut Doku 1,670ms!):  
+Trennzeichen Periodendauer 1,750ms (571Hz) -> (laut Doku 1,670ms!):  
 ![](Oszi_Z9001_Out_Space.png)
 
 0-Bit Periodendauer 500µs (2kHz) > (laut Doku 417µs!):  
@@ -21,16 +21,16 @@ Timing des Signals wie folgt beschrieben:
 - 0-Bit: 833µs
 - 1-Bit: 417µs
 
-Die Dokumentation ist hier leider falsch. Die 0-Bits sind die kürzesten, die 1-Bits sind doppelt solang wie die 0-Bits und die Trennzeichen sind wiederum doppelt solang, wie die 1-Bits.
+Die Dokumentation ist hier leider falsch. Die 0-Bits sind die kürzesten, die 1-Bits sind doppelt solang wie die 0-Bits und die Trennzeichen sind wiederum doppelt solang wie die 1-Bits.
 
 In der ebenfalls auf [Ulrichs Seite zu findenden Systembeschreibung](http://www.sax.de/~zander/z9001/z9_os.pdf) im Abschnitt *2.3.5 Kassettenaufzeichnung* ist die Zuordnung richtig und die angegebenen Werte etwas anders:
 - 0-Bit: 2500Hz (->400µs)
 - 1-Bit: 1250Hz (->800µs)
 - Trennzeichen: 625Hz (->1600µs)
 
-Das reale Timing entspricht nicht exakt der Dokumentation. Die Abweichung ist nicht prozentual gleich. Der Takt meines Z9001 ist noch immer exakt, das habe ich überprüft.
+Das reale Timing entspricht nicht exakt der Dokumentation. Die Abweichung ist auch nicht prozentual gleich. Der Takt meines Z9001 ist noch immer exakt, das habe ich überprüft.
 
-Ich gehe davon aus, dass die Exemplarstreuungen sehr gering sind. Somit sind diese ausgemessenen Werte für den Z9001 repräsentativ:
+Ich gehe davon aus, dass die Exemplarstreuungen der Quarze sehr gering sind. Somit sind diese ausgemessenen Werte für den Z9001 repräsentativ:
 - Trennzeichen: 1750µs
 - 1-Bit: 920µs
 - 0-Bit: 500µs
