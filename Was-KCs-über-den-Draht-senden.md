@@ -1,0 +1,32 @@
+# Signal-Timing laut Dokumentation
+Wie sieht es nun in der Realität aus? Ich habe die Signal direkt am Ausgang mit meinem Oszi ausgemessen.
+## Z9001
+Vorton/Trennzeichen Periodendauer 1,750ms (571Hz) -> (laut Doku 1,670ms!):  
+![](Oszi_Z9001_Out_Space.png)
+
+0-Bit Periodendauer 500µs (2kHz) > (laut Doku 417µs!):  
+![](Oszi_Z9001_Out_Zero.png)
+
+1-Bit Periodendauer 920µs (1,087kHz) -> (laut Doku 833µs!):  
+![](Oszi_Z9001_Out_One.png)
+
+Aufnahmevorton aus 1-Bits 920µs (1,087kHz):  
+![](Oszi_Z9001_Out_One_Vorton.png)
+
+Ein vollständiges Byte:  
+![](Oszi_Z9001_Out_Byte.png)
+
+In der auf [Ulrich Zanders Seite verfügbaren, digitalisierten Version der Funktionsbeschreibung](http://www.sax.de/~zander/z9001/doku/z9_fub.pdf) im Abschnitt *3.6. Kassetteninterface* ist das
+Timing des Signals wie folgt beschrieben:
+- Trennzeichen (dort inkorrekterweise als Vorton bezeichnet): 1,67ms
+- 0-Bit: 833µs
+- 1-Bit: 417µs
+
+Die Dokumentation ist hier leider falsch. Die 0-Bits sind die kürzesten, die 1-Bits sind doppelt solang wie die 0-Bits und die Trennzeichen sind wiederum doppelt solang, wie die 1-Bits.
+
+Das reale Timing entspricht ebenfalls nicht exakt der Dokumentation. Die Abweichung ist nicht prozentual gleich. Der Takt meines Z9001 ist noch immer exakt, das habe ich überprüft.
+
+Ich gehe davon aus, dass die Exemplarstreuungen sehr gering sind. Somit sind diese ausgemessenen Werte für den Z9001 repräsentativ:
+- Trennzeichen: 1750µs
+- 1-Bit: 920µs
+- 0-Bit: 500µs
