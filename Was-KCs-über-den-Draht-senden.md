@@ -23,9 +23,16 @@ Timing des Signals wie folgt beschrieben:
 
 Die Dokumentation ist hier leider falsch. Die 0-Bits sind die kürzesten, die 1-Bits sind doppelt solang wie die 0-Bits und die Trennzeichen sind wiederum doppelt solang, wie die 1-Bits.
 
-Das reale Timing entspricht ebenfalls nicht exakt der Dokumentation. Die Abweichung ist nicht prozentual gleich. Der Takt meines Z9001 ist noch immer exakt, das habe ich überprüft.
+In der ebenfalls auf [Ulrichs Seite zu findenden Systembeschreibung](http://www.sax.de/~zander/z9001/z9_os.pdf) im Abschnitt *2.3.5 Kassettenaufzeichnung* ist die Zuordnung richtig und die angegebenen Werte etwas anders:
+- 0-Bit: 2500Hz (->400µs)
+- 1-Bit: 1250Hz (->800µs)
+- Trennzeichen: 625Hz (->1600µs)
+
+Das reale Timing entspricht nicht exakt der Dokumentation. Die Abweichung ist nicht prozentual gleich. Der Takt meines Z9001 ist noch immer exakt, das habe ich überprüft.
 
 Ich gehe davon aus, dass die Exemplarstreuungen sehr gering sind. Somit sind diese ausgemessenen Werte für den Z9001 repräsentativ:
 - Trennzeichen: 1750µs
 - 1-Bit: 920µs
 - 0-Bit: 500µs
+
+Letztlich muss der KC mit einer recht großen Toleranz der Abspielgeschwindigkeit der damaligen Kassettenrecorder zurechtkommen, er muss also recht große Abweichungen von der Norm akzeptieren.
