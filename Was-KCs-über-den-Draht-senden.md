@@ -1,6 +1,5 @@
-# Signal-Timing laut Dokumentation
 Wie sieht es nun in der Realität aus? Ich habe die Signal direkt am Ausgang mit meinem Oszi ausgemessen.
-## Z9001
+# Z9001
 Vorton/Trennzeichen Periodendauer 1,750ms (571Hz) -> (laut Doku 1,670ms!):  
 ![](Oszi_Z9001_Out_Space.png)
 
