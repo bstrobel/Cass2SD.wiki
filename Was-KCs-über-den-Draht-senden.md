@@ -1,19 +1,19 @@
 Wie sieht es nun in der Realität aus? Ich habe die Signal direkt am Ausgang mit meinem Oszi ausgemessen.
 # Z9001
 Trennzeichen Periodendauer 1,750ms (571Hz) -> (laut Doku 1,670ms!):  
-![](Was-KCs-über-den-Draht-senden/Oszi_Z9001_Out_Space.png)
+![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_Space.png)
 
 0-Bit Periodendauer 500µs (2kHz) > (laut Doku 417µs!):  
-![](Was-KCs-über-den-Draht-senden/Oszi_Z9001_Out_Zero.png)
+![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_Zero.png)
 
 1-Bit Periodendauer 920µs (1,087kHz) -> (laut Doku 833µs!):  
-![](Was-KCs-über-den-Draht-senden/Oszi_Z9001_Out_One.png)
+![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_One.png)
 
 Aufnahmevorton aus 1-Bits 920µs (1,087kHz):  
-![](Was-KCs-über-den-Draht-senden/Oszi_Z9001_Out_One_Vorton.png)
+![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_One_Vorton.png)
 
 Ein vollständiges Byte:  
-![](Was-KCs-über-den-Draht-senden/Oszi_Z9001_Out_Byte.png)
+![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_Byte.png)
 
 In der auf [Ulrich Zanders Seite verfügbaren, digitalisierten Version der Funktionsbeschreibung](http://www.sax.de/~zander/z9001/doku/z9_fub.pdf) im Abschnitt *3.6. Kassetteninterface* ist das
 Timing des Signals wie folgt beschrieben:
@@ -28,7 +28,7 @@ In der ebenfalls auf [Ulrichs Seite zu findenden Systembeschreibung](http://www.
 - 1-Bit: 1250Hz (->800µs)
 - Trennzeichen: 625Hz (->1600µs)
 
-Das reale Timing entspricht nicht exakt der Dokumentation. Die Abweichung ist auch nicht prozentual gleich. Der Takt meines Z9001 ist noch immer exakt, das habe ich überprüft.
+Das reale Timing entspricht nicht exakt der Dokumentation. Die Abweichung ist auch nicht prozentual gleich. Der Takt meines Z9001 ist noch immer exakt, das habe ich ueberprüft.
 
 Ich gehe davon aus, dass die Exemplarstreuungen der Quarze sehr gering sind. Somit sind diese ausgemessenen Werte für den Z9001 repräsentativ:
 - Trennzeichen: 1750µs
