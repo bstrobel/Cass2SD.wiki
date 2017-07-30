@@ -1,13 +1,14 @@
 Wie sieht es nun in der Realität aus? Ich habe die Signal direkt am Ausgang mit meinem Oszi ausgemessen.
-# Z9001
+# Messung der Timings für 1-, 0- und Trennzeichen
+## Z9001
 Trennzeichen Periodendauer 1,750ms (571Hz) -> (laut Doku 1,670ms!):  
 ![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_Space.png)
 
-0-Bit Periodendauer 500µs (2kHz) > (laut Doku 417µs!):  
-![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_Zero.png)
-
 1-Bit Periodendauer 920µs (1,087kHz) -> (laut Doku 833µs!):  
 ![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_One.png)
+
+0-Bit Periodendauer 500µs (2kHz) > (laut Doku 417µs!):
+![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_Zero.png)
 
 Aufnahmevorton aus 1-Bits 920µs (1,087kHz):  
 ![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_One_Vorton.png)
@@ -28,6 +29,36 @@ In der ebenfalls auf [Ulrichs Seite zu findenden Systembeschreibung](http://www.
 - 1-Bit: 1250Hz (->800µs)
 - Trennzeichen: 625Hz (->1600µs)
 
+## KC85/3
+Trennzeichen Periodendauer 1,820ms (549,4Hz)  -> (laut Doku 1,666ms/600Hz):
+![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Space.png)
+
+1-Bit Periodendauer 980µs (1,020kHz) -> (laut Doku 833µs/1200Hz!):  
+![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_One.png)
+
+0-Bit Periodendauer 540µs (1,852kHz) > (laut Doku 417µs/2400Hz!):
+![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Zero)
+
+# Letztes Trennzeichen "unvollständig"
+
+Bei beiden KCs ist die zweite Halbwelle des letzten Trennzeichens "unendlich" lang.
+
+Letztes Trennzeichen beim Z9001:  
+![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_End_High.png)
+
+Letztes Trennzeichen beim KC85/3:  
+![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Last_Space_Incomplete.png)
+
+Das ist natürlich formal richtig. Für die Datenübetragung ist es aber von Nachteil. Die KCs selbst haben damit ein Problem, denn machnmal fehlt der "finale Knackser", der dann das letzte Trennzeichen und damit die Übetragung beendet.
+
+Ich denke, es wäre ein leichtes gewesen, das Ende der Übertragung durch 2 oder mehr Trennzeichen in Folge anzugeigen. Fast 35 Jahre nach der Entwicklung sind solche Überlegungen jedoch müsig. Auf jeden Fall muss Cass2SD damit umgehen können.
+
+# Überlange Trennzeichen zwischen den Blöcken
+
+
+
+# Fazit
+
 Das reale Timing entspricht nicht exakt der Dokumentation. Die Abweichung ist auch nicht prozentual gleich. Der Takt meines Z9001 ist noch immer exakt, das habe ich ueberprüft.
 
 Ich gehe davon aus, dass die Exemplarstreuungen der Quarze sehr gering sind. Somit sind diese ausgemessenen Werte für den Z9001 repräsentativ:
@@ -35,9 +66,4 @@ Ich gehe davon aus, dass die Exemplarstreuungen der Quarze sehr gering sind. Som
 - 1-Bit: 920µs
 - 0-Bit: 500µs
 
-# KC85/3
-Trennzeichen Periodendauer 1,820ms (549,4Hz)  -> (laut Doku 1,666ms/600Hz):
-![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Space.bmp)
-
-# Fazit
 Letztlich muss der KC mit einer recht großen Toleranz der Abspielgeschwindigkeit der damaligen Kassettenrecorder zurechtkommen, er muss also recht große Abweichungen von der Norm akzeptieren.
