@@ -5,7 +5,7 @@ _Was schon lange für Autoradios gilt soll nun auch für unsere KCs gelten: Kass
 In diesem Wiki versuche ich alle "Forschungsergebnisse" im Zusammenhang mit der externen Datenspeicherung festzuhalten. Das hier angesammelte Wissen ist zum Teil nötig, um verschiedene Designentscheidungen im Code nachvollziehen zu können.
 
 ## Themen
-- [Kassettenports der KCs](Kassettenports-der-KCs)
+- [Schaltungstechnik der Kassettenports der KCs](Schaltungstechnik-der-Kassettenports-der-KCs)
 - [Was die KCs über den Draht senden](Was-KCs-über-den-Draht-senden)
 - [Dateiformate zur Speicherung von KC-Daten auf PCs]()
 - [Besonderheiten der Implementierung von Cass2SD]()
