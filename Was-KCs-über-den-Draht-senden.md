@@ -46,7 +46,7 @@ Trennzeichen Periodendauer 1,820ms (549,4Hz)  -> (laut Doku 1,666ms/600Hz):
 
 # Letztes Trennzeichen "unvollständig"
 
-Bei beiden KCs ist die zweite Halbwelle des letzten Trennzeichens "unendlich" lang.
+Bei beiden KCs ist die zweite Halbwelle des allerletzten Trennzeichens einer Übertragung "unendlich" lang.
 
 Letztes Trennzeichen beim Z9001:  
 ![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_End_High.png)
@@ -60,7 +60,24 @@ Ich denke, es wäre ein leichtes gewesen, das Ende der Übertragung durch 2 oder
 
 # Überlange Trennzeichen zwischen den Blöcken
 
+Trennzeichen, die das letzte Byte eines Blockes vom ersten 1-Bit des Vortons des nächsten Blockes trennen,
+haben eine weit außerhalb der Norm liegende Länge der zweiten Halbwelle. Die Länge dieser zweiten Halbwelle ist
+dabei nicht konstant, sondern schwankt auch in gewissen Grenzen.
 
+Diese Verhalten wird dann zum Problem, wenn eine Timeoutautomatik, die die "unendliche" zweite Halbwelle des
+letzten Trennzeichen und damit das Ende der Übertragung erkennen soll, einen zu kleinen Wert annimmt. Ich hatte anfangs
+damit zu kämpfen, dass Cass2SD die Aufnahme immer nach dem ersten Block abbrach. Erst als ich mir nochmals den gesamten
+Signalverlauf im Logikanalysator anschaute, fielen mir diese überlangen Trennzeichen auf.
+
+Beim Z9001 sind diese zu langen Halbwellen nur etwa 3800µs lang (die Zeit variiert etwas). Aus diesem Grund sind sie mir auch zuerst nicht aufgefallen:  
+![](Was-KCs-ueber-den-Draht-senden/Z9001_Long_Space_Between_Blocks.PNG)
+
+Beim KC85/3, mit dem ich mich erst beschäftigt hatte, nachdem Cass2SD mit dem Z9001 zuverlässig lief, liegen sie im Bereich von über 100ms und sind damit wesentlich länger.
+Hier sind sie schon bei entsprechenden Einstellungen im normalen Oszillogram zu sehen:  
+![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Long_Spaces_Between_Blocks.png)
+
+Hier ein solches Trennzeichen vergrößert und ausgemessen:  
+![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Long_Spaces_Between_Blocks_measured.png)
 
 # Fazit
 
