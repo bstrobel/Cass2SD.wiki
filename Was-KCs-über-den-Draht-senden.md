@@ -39,7 +39,7 @@ Trennzeichen Periodendauer 1,820ms (549,4Hz)  -> (laut Doku 1,666ms/600Hz):
 ![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Space.png)
 
 1-Bit Periodendauer 980µs (1,020kHz) -> (laut Doku 833µs/1200Hz!):  
-![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_One.png)
+![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_One.png)
 
 0-Bit Periodendauer 540µs (1,852kHz) > (laut Doku 417µs/2400Hz!):
 ![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Zero.png)
@@ -74,4 +74,4 @@ Ich gehe davon aus, dass die Exemplarstreuungen der Quarze sehr gering sind. Som
 | 1-Bit        |  920µs       | 980µs         | 833µs              |
 | 0-Bit        |  500µs       | 540µs         | 417µs              |
 
-Letztlich muss der KC mit einer recht großen Toleranz der Abspielgeschwindigkeit der damaligen Kassettenrecorder zurechtkommen, er muss also recht große Abweichungen von der Norm akzeptieren.
+Letztlich muss der KC mit einer großen Bandbreite der Abspielgeschwindigkeit der damaligen Kassettenrecorder zurechtkommen, er muss also recht große Abweichungen von der Norm akzeptieren.
