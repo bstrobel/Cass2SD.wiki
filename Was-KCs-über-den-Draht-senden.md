@@ -68,10 +68,10 @@ Das reale Timing entspricht nicht exakt der Dokumentation. Die Abweichung ist au
 
 Ich gehe davon aus, dass die Exemplarstreuungen der Quarze sehr gering sind. Somit sind diese ausgemessenen Werte für die KCs repräsentativ:
 
-| Zeichen      | Timing Z9001 | Timing KC85/3 |
-|--------------|-------------:|--------------:|
-| Trennzeichen | 1750µs       | 1820µs        |
-| 1-Bit        |  920µs       | 980µs         |
-| 0-Bit        |  500µs       | 540µs         |
+| Zeichen      | Timing Z9001 | Timing KC85/3 | laut Dokumentation |
+|--------------|-------------:|--------------:|-------------------:|
+| Trennzeichen | 1750µs       | 1820µs        | 1677µs             |
+| 1-Bit        |  920µs       | 980µs         | 833µs              |
+| 0-Bit        |  500µs       | 540µs         | 417µs              |
 
 Letztlich muss der KC mit einer recht großen Toleranz der Abspielgeschwindigkeit der damaligen Kassettenrecorder zurechtkommen, er muss also recht große Abweichungen von der Norm akzeptieren.
