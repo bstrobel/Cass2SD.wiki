@@ -36,6 +36,8 @@ Ich gehe davon aus, dass die Exemplarstreuungen der Quarze sehr gering sind. Som
 - 0-Bit: 500µs
 
 # KC85/3
+Trennzeichen Periodendauer 1,820ms (549,4Hz)  -> (laut Doku 1,666ms/600Hz):
+![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Space.bmp)
 
 # Fazit
 Letztlich muss der KC mit einer recht großen Toleranz der Abspielgeschwindigkeit der damaligen Kassettenrecorder zurechtkommen, er muss also recht große Abweichungen von der Norm akzeptieren.
