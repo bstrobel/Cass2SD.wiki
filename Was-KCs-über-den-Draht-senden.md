@@ -1,20 +1,6 @@
 Wie sieht es nun in der Realität aus? Ich habe die Signal direkt am Ausgang mit meinem Oszi ausgemessen.
 # Messung der Timings für 1-, 0- und Trennzeichen
 ## Z9001
-Trennzeichen Periodendauer 1,750ms (571Hz) -> (laut Doku 1,670ms!):  
-![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_Space.png)
-
-1-Bit Periodendauer 920µs (1,087kHz) -> (laut Doku 833µs!):  
-![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_One.png)
-
-0-Bit Periodendauer 500µs (2kHz) > (laut Doku 417µs!):
-![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_Zero.png)
-
-Aufnahmevorton aus 1-Bits 920µs (1,087kHz):  
-![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_One_Vorton.png)
-
-Ein vollständiges Byte:  
-![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_Byte.png)
 
 In der auf [Ulrich Zanders Seite verfügbaren, digitalisierten Version der Funktionsbeschreibung](http://www.sax.de/~zander/z9001/doku/z9_fub.pdf) im Abschnitt *3.6. Kassetteninterface* ist das
 Timing des Signals wie folgt beschrieben:
@@ -29,7 +15,26 @@ In der ebenfalls auf [Ulrichs Seite zu findenden Systembeschreibung](http://www.
 - 1-Bit: 1250Hz (->800µs)
 - Trennzeichen: 625Hz (->1600µs)
 
+Das habe ich tatsächlich gemessen:
+
+Trennzeichen Periodendauer 1,750ms (571Hz) -> (laut Doku 1,670ms bzw 1,600ms/625Hz):  
+![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_Space.png)
+
+1-Bit Periodendauer 920µs (1,087kHz) -> (laut Doku 833µs bzw. 800µs/1250Hz):  
+![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_One.png)
+
+0-Bit Periodendauer 500µs (2kHz) > (laut Doku 417µs bzw. 400µs/2500Hz):
+![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_Zero.png)
+
 ## KC85/3
+
+Im Systemhandbuch des KC85/3 werden folgende Timings angegeben:
+- 0-Bit: 2400Hz (->417µs)
+- 1-Bit: 1200Hz (->833µs)
+- Trennzeichen: 600Hz (->1667µs)
+
+Meine Messungen:
+
 Trennzeichen Periodendauer 1,820ms (549,4Hz)  -> (laut Doku 1,666ms/600Hz):
 ![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Space.png)
 
@@ -37,7 +42,7 @@ Trennzeichen Periodendauer 1,820ms (549,4Hz)  -> (laut Doku 1,666ms/600Hz):
 ![](Was-KCs-ueber-den-Draht-senden/Oszi_Z9001_Out_One.png)
 
 0-Bit Periodendauer 540µs (1,852kHz) > (laut Doku 417µs/2400Hz!):
-![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Zero)
+![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Zero.png)
 
 # Letztes Trennzeichen "unvollständig"
 
@@ -51,7 +56,7 @@ Letztes Trennzeichen beim KC85/3:
 
 Das ist natürlich formal richtig. Für die Datenübetragung ist es aber von Nachteil. Die KCs selbst haben damit ein Problem, denn machnmal fehlt der "finale Knackser", der dann das letzte Trennzeichen und damit die Übetragung beendet.
 
-Ich denke, es wäre ein leichtes gewesen, das Ende der Übertragung durch 2 oder mehr Trennzeichen in Folge anzugeigen. Fast 35 Jahre nach der Entwicklung sind solche Überlegungen jedoch müsig. Auf jeden Fall muss Cass2SD damit umgehen können.
+Ich denke, es wäre ein leichtes gewesen, das Ende der Übertragung durch 2 oder mehr Trennzeichen in Folge anzuzeigen. Fast 35 Jahre nach der Entwicklung sind solche Überlegungen jedoch müsig. Auf jeden Fall muss Cass2SD damit umgehen können.
 
 # Überlange Trennzeichen zwischen den Blöcken
 
@@ -59,11 +64,14 @@ Ich denke, es wäre ein leichtes gewesen, das Ende der Übertragung durch 2 oder
 
 # Fazit
 
-Das reale Timing entspricht nicht exakt der Dokumentation. Die Abweichung ist auch nicht prozentual gleich. Der Takt meines Z9001 ist noch immer exakt, das habe ich ueberprüft.
+Das reale Timing entspricht nicht exakt der Dokumentation. Die Abweichung ist auch nicht prozentual gleich.
 
-Ich gehe davon aus, dass die Exemplarstreuungen der Quarze sehr gering sind. Somit sind diese ausgemessenen Werte für den Z9001 repräsentativ:
-- Trennzeichen: 1750µs
-- 1-Bit: 920µs
-- 0-Bit: 500µs
+Ich gehe davon aus, dass die Exemplarstreuungen der Quarze sehr gering sind. Somit sind diese ausgemessenen Werte für die KCs repräsentativ:
+
+| Zeichen      | Timing Z9001 | Timing KC85/3 |
+|--------------|-------------:|--------------:|
+| Trennzeichen | 1750µs       | 1820µs        |
+| 1-Bit        |  920µs       | 980µs         |
+| 0-Bit        |  500µs       | 540µs         |
 
 Letztlich muss der KC mit einer recht großen Toleranz der Abspielgeschwindigkeit der damaligen Kassettenrecorder zurechtkommen, er muss also recht große Abweichungen von der Norm akzeptieren.
