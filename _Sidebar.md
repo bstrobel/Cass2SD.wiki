@@ -1,5 +1,5 @@
 - [Startseite](Home)
-- Untersuchung zu den techschnischen Anforderungen
+- Untersuchung zu den technischen Anforderungen
   - [Schaltungstechnik der Kassettenports der KCs](Schaltungstechnik-der-Kassettenports-der-KCs)
   - [Was KCs über den Draht senden](Was-KCs-über-den-Draht-senden)
   - [Übertragungsprotokoll](Übertragungsprotokoll)
