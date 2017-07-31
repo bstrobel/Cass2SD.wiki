@@ -1,0 +1,8 @@
+- [Startseite](Home)
+- Untersuchung zu den techschnischen Anforderungen
+  - [Schaltungstechnik der Kassettenports der KCs](Schaltungstechnik-der-Kassettenports-der-KCs)
+  - [Was KCs über den Draht senden](Was-KCs-über-den-Draht-senden)
+  - [Übertragungsprotokoll](Übertragungsprotokoll)
+- Implementierung/Planung
+  - [Dateiformate](Dateiformate)
+  - [Benutzeroberfläche](Benutzeroberfläche)
