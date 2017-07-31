@@ -29,7 +29,7 @@ _Was schon lange für Autoradios gilt soll nun auch für unsere KCs gelten: Kass
   - Verzeichnisse anlegen.
   - Dateien und Verzeichnisse löschen.  
 	
-## Dinge, die noch nicht erledigt wurden
+## Dinge, die noch in der Planung sind
 - Kompletten Schaltplan zeichnen, da die Schaltung zum großen Teil bisher nur auf dem Steckbrett existiert.
 - Leiterplatte entwerfen und fertigen lassen.
 - Compilierte Dateien hochladen und Anleitung erstellen, wie sie in einen AVR geladen werden können.
