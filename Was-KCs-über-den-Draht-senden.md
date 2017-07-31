@@ -1,4 +1,6 @@
-Während der Implementation stellte ich sehr schnell fest, dass es nicht reicht, einfach die Timings und die kurzen Protokollbeschreibungen, die im Internet zu finden als Arbeitsgrundlage zu nehmen. Das reale Verhalten der KCs weicht teilweise signifikant ab, wodurch unerklärtliche Phänomene auftraten. Aus diesem Grund habe ich mit einem Digitalen Speicheroszilloskop (Rigol DS1054Z 4 Kanäle, 50MHz) und einem Salaea Logic Analyzer (8 Ports, 24MSamples/s) untersucht, welche Signale die KCs tatsächlich am Kassettenport ausgeben.
+Während der Implementation stellte ich sehr schnell fest, dass es nicht reicht, einfach die Timings und die kurzen Protokollbeschreibungen, die im Internet zu finden als Arbeitsgrundlage zu nehmen.
+
+Das reale Verhalten der KCs weicht teilweise signifikant ab, wodurch unerklärtliche Phänomene auftraten. Aus diesem Grund habe ich mit einem Digitalen Speicheroszilloskop (Rigol DS1054Z 4 Kanäle, 50MHz) und einem Salaea Logic Analyzer (8 Ports, 24MSamples/s) untersucht, welche Signale die KCs tatsächlich am Kassettenport ausgeben.
 
 # Zusammenfassung der Erkenntnisse
 
