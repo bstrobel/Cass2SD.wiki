@@ -12,7 +12,7 @@
   - Ziel war es, die Daten so zu speichern, dass sie bei der Wiedergabe wieder genauso hergestellt werden können.
 - Die **Wiedergabe** wurde möglichst fehlertolerant gestaltet, was aber angesichts der langen Historie und der vielen entstandenen
   und nicht standardisierten Formate nicht immer erfolgreich funktioniert.
-  - Jede Datei wird zuerst auf den TAP-Header überprüft. Wird dieser gefunden, so werden folgende Annahmen getroffen:
+  - Jede Datei wird zuerst auf den TAP-Header überprüft. Wird dieser gefunden, so wird von folgenden Bedingungen ausgegangen:
     - Der erste Block enthält einen gültigen Standard-FCB oder BASIC-FCB.
 	- Blocknummern sind enthalten.
 	- Blockprüfsummen sind nicht enthalten.
