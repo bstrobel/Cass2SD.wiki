@@ -1,5 +1,25 @@
-Wie sieht es nun in der Realität aus? Ich habe die Signal direkt am Ausgang mit meinem Oszi ausgemessen.
+Während der Implementation stellte ich sehr schnell fest, dass es nicht reicht, einfach die Timings und die kurzen Protokollbeschreibungen, die im Internet zu finden als Arbeitsgrundlage zu nehmen. Das reale Verhalten der KCs weicht teilweise signifikant ab, wodurch unerklärtliche Phänomene auftraten. Aus diesem Grund habe ich mit einem Digitalen Speicheroszilloskop (Rigol DS1054Z 4 Kanäle, 50MHz) und einem Salaea Logic Analyzer (8 Ports, 24MSamples/s) untersucht, welche Signale die KCs tatsächlich am Kassettenport ausgeben.
+
+# Zusammenfassung der Erkenntnisse
+
+Das reale Timing entspricht nicht exakt der Dokumentation. Die Abweichung ist auch nicht prozentual gleich.
+
+Ich gehe davon aus, dass die Exemplarstreuungen der Quarze in den Takrgeneratoren sehr gering sind. Somit sind diese ausgemessenen Werte für die KCs repräsentativ:
+
+| Zeichen      | Timing Z9001 | Timing KC85/3 | laut Dokumentation |
+|--------------|-------------:|--------------:|-------------------:|
+| Trennzeichen | 1750µs       | 1820µs        | 1677µs             |
+| 1-Bit        |  920µs       | 980µs         | 833µs              |
+| 0-Bit        |  500µs       | 540µs         | 417µs              |
+
+Letztlich muss der KC mit einer großen Bandbreite der Abspielgeschwindigkeit der damaligen Kassettenrecorder zurechtkommen, also recht große Abweichungen von der Norm tolerieren.
+
+Die Timings der Trennzeichen sind davon abweichend:
+- Trennzeichen am Ende eines Blocks (also diejenigen, die das Prüfsummen-Byte abschließen und vor dem Block-Vorton des nächsten Blocks kommen) können eine bis zu 110ms lange zweite Halbwelle haben.
+- Die Zweite Halbwelle des allerletzten Trennzeichens einer Übertragung hat keine Begrenzung, ist also "unendlich".
+
 # Messung der Timings für 1-, 0- und Trennzeichen
+
 ## Z9001
 
 In der auf [Ulrich Zanders Seite verfügbaren, digitalisierten Version der Funktionsbeschreibung](http://www.sax.de/~zander/z9001/doku/z9_fub.pdf) im Abschnitt *3.6. Kassetteninterface* ist das
@@ -78,17 +98,3 @@ Hier sind sie schon bei entsprechenden Einstellungen im normalen Oszillogram zu 
 
 Hier ein solches Trennzeichen vergrößert und ausgemessen:  
 ![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Long_Spaces_Between_Blocks_measured.png)
-
-# Fazit
-
-Das reale Timing entspricht nicht exakt der Dokumentation. Die Abweichung ist auch nicht prozentual gleich.
-
-Ich gehe davon aus, dass die Exemplarstreuungen der Quarze sehr gering sind. Somit sind diese ausgemessenen Werte für die KCs repräsentativ:
-
-| Zeichen      | Timing Z9001 | Timing KC85/3 | laut Dokumentation |
-|--------------|-------------:|--------------:|-------------------:|
-| Trennzeichen | 1750µs       | 1820µs        | 1677µs             |
-| 1-Bit        |  920µs       | 980µs         | 833µs              |
-| 0-Bit        |  500µs       | 540µs         | 417µs              |
-
-Letztlich muss der KC mit einer großen Bandbreite der Abspielgeschwindigkeit der damaligen Kassettenrecorder zurechtkommen, er muss also recht große Abweichungen von der Norm akzeptieren.
