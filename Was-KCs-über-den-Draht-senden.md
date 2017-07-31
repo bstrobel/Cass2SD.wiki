@@ -2,6 +2,14 @@ Während der Implementation stellte ich sehr schnell fest, dass es nicht reicht,
 
 Das reale Verhalten der KCs weicht teilweise signifikant ab, wodurch unerklärtliche Phänomene auftraten. Aus diesem Grund habe ich mit einem Digitalen Speicheroszilloskop (Rigol DS1054Z 4 Kanäle, 50MHz) und einem Salaea Logic Analyzer (8 Ports, 24MSamples/s) untersucht, welche Signale die KCs tatsächlich am Kassettenport ausgeben.
 
+# Inhalt
+- [Zusammenfassung der Erkenntnisse](#zusammenfassung-der-erkenntnisse)
+- [Messung der Timings für 1-, 0- und Trennzeichen](#messung-der-timings-f%C3%BCr-1--0--und-trennzeichen)
+  - [Z9001](#Z9001)
+  - [KC85/3](#kc853)
+- [Letztes Trennzeichen "unvollständig"](#letztes-trennzeichen-unvollst%C3%A4ndig)
+- [Überlange Trennzeichen zwischen den Blöcken](#%C3%9Cberlange-trennzeichen-zwischen-den-bl%C3%B6cken)
+
 # Zusammenfassung der Erkenntnisse
 
 Das reale Timing entspricht nicht exakt der Dokumentation. Die Abweichung ist auch nicht prozentual gleich.
@@ -92,9 +100,10 @@ damit zu kämpfen, dass Cass2SD die Aufnahme immer nach dem ersten Block abbrach
 Signalverlauf im Logikanalysator anschaute, fielen mir diese überlangen Trennzeichen auf.
 
 Beim Z9001 sind diese zu langen Halbwellen nur etwa 3800µs lang (die Zeit variiert etwas). Aus diesem Grund sind sie mir auch zuerst nicht aufgefallen:  
-![](Was-KCs-ueber-den-Draht-senden/Z9001_Long_Space_Between_Blocks.PNG)
+[![](Was-KCs-ueber-den-Draht-senden/Z9001_Long_Space_Between_Blocks.PNG)](Was-KCs-ueber-den-Draht-senden/Z9001_Long_Space_Between_Blocks.PNG)
 
 Beim KC85/3, mit dem ich mich erst beschäftigt hatte, nachdem Cass2SD mit dem Z9001 zuverlässig lief, liegen sie im Bereich von über 100ms und sind damit wesentlich länger.
+
 Hier sind sie schon bei entsprechenden Einstellungen im normalen Oszillogram zu sehen:  
 ![](Was-KCs-ueber-den-Draht-senden/Oszi_KC853_Out_Long_Spaces_Between_Blocks.png)
 
