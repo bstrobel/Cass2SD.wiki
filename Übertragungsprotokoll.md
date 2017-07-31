@@ -3,7 +3,7 @@
 - Die 8 Bits jedes Bytes werden in der Reihenfolge vom niederwertigsten zum höchstwertigsten Byte übetragen (LSB first).
 - Nach den 8 Bits eines Bytes folgt immer ein Trennzeichen.
 
-![](Uebetragungsprotokoll/Protokoll-Bits_And_Bytes.png)
+![](Uebertragungsprotokoll/Protokoll-Bits_And_Bytes.PNG)
 
 # Bytes und Blocks
 - Jeweils 128 Bytes der Quelldaten werden in einem Block zusammengefasst.
@@ -14,5 +14,5 @@
 -- Folgende Blöcke werden durch 160 1-Bits eingeleitet.
 -- In einigen Fällen wird der letzte Block (der oft die Blocknummer 255 zugewiesen bekommt) mit 5296 1-Bits eingeleitet.
 
-![](Uebetragungsprotokoll/Protokoll_Vorton.PNG)
-![](Uebetragungsprotokoll/Protokoll_Vortonlaengen.PNG)
+![](Uebertragungsprotokoll/Protokoll_Vorton.PNG)
+![](Uebertragungsprotokoll/Protokoll_Vortonlaengen.PNG)
