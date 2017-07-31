@@ -1,3 +1,7 @@
+# Inhalt
+- [Aufbau eines Bytes im Datenstrom](#aufbau-eines-bytes-im-datenstrom)
+- [Bytes und Blocks](#bytes-und-blocks)
+- [Messung der Vortonlängen mit Hilfe des Logikanalysators](#messung-der-vortonl%C3%A4ngen-mit-hilfe-des-logikanalysators)
 # Aufbau eines Bytes im Datenstrom
 - Die Übetragung erfolgt Byte-weise.
 - Die 8 Bits jedes Bytes werden in der Reihenfolge vom niederwertigsten zum höchstwertigsten Byte übetragen (LSB first).

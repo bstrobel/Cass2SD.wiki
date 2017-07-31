@@ -1,3 +1,12 @@
+# Inhalt
+- [Kassettenport - Ausgang](#kassettenport---ausgang)
+  - [Z9001](#z9001)
+  - [KC85/3](#kc853)
+- [Kassettenport - Eingang](#kassettenport---eingang)
+  - [Z9001](#z9001-1)
+  - [KC85/3](#kc853-1)
+  - [Geracord GC6010](#geracord-gc6010---typischer-ddr-kassettenrecorder-der-mit-kcs-benutzt-wurde-hatte-ich-selbst)
+
 # Kassettenport - Ausgang
 ## Z9001
 ![](Kassettenports-der-KCs/Z9001_Kassettenausgang.PNG)
