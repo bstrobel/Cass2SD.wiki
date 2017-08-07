@@ -27,7 +27,7 @@ Die Schaltung besteht aus einem Schmitt-Trigger, der mit einem LM358 realisiert 
 
 Ein wichtiges Designziel war es, die Spannungsversorgung aus einer einfachen Spannungsquelle zu realisieren. Der LM358 ist kein Rail-to-Rail-OPV, kann aber Signale zwischen 0V und (VCC-2V) verarbeiten. Er kann mit einfacher Stromversorgung ab 3V betrieben werden. Bei 5V ist seine maximale Ausgangsspannung 3,5V (VCC-1,5V), was dem Atmel µC als High-Pegel genügt, der Atmel hat an allen Ports Schmitt-Trigger-Eingänge. Die minimale Ausgangsspannung des LM358 liegt unter 20mV.
 
-Um nicht hart an der unteren Grenze der Eingangsspannunge arbeiten zu müssen, hab ich mit dem zweiten OPV im Gehäuse des LM358 eine virtuelle Masse erzeugt. Deren Potential liegt nicht auf VCC/2 sondern bei etwa bei 1,65V, was etwa in der Mitte des empfohlenen Eingangsspannungsbereichs liegt.
+Um nicht hart an der unteren Grenze der Eingangsspannunge arbeiten zu müssen, hab ich mit dem zweiten OPV im Gehäuse des LM358 eine virtuelle Masse erzeugt. Deren Potential liegt nicht auf VCC/2 sondern bei etwa 1,65V, was etwa in der Mitte des empfohlenen Eingangsspannungsbereichs liegt.
 
 Der Eingang wird über einen 100kOhm Widerstand mit der virtuellen Masse verbunden, um sicherzustellen, dass dieser auf einem definierten Potential liegt.
 
