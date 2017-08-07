@@ -11,7 +11,7 @@ _Was schon lange für Autoradios gilt soll nun auch für unsere KCs gelten: Kass
 - Getestet wurde mit meinen beiden KCs, einem Z9001 (KC85/1.10) und einem KC85/3.
 - Das Projekt wurde mit in meinem Bastelfundus vorhandenen Teilen umgesetzt, als da wären:
   - 8-bit Microcontroller ATMEL ATMega328P-PU
-  - LCD 1602 (2 Zeilen zu 16 Zeichen mit HD44780-kompatiblem Controller)
+  - LCD 1602 (2 Zeilen zu 16 Zeichen mit HD44780-kompatiblem Controller und Hintergrundbeleuchtung)
   - LM358 Doppel-OPV für den Eingangsverstärker/Schmitt-Trigger
   - MicroSD Card Adapter für Arduino, welcher schon die notwendigen Pegelwandler von 3,3V auf 5V enthält, aber leider keine Erkennung,
   ob eine Karte gesteckt ist.
@@ -29,10 +29,8 @@ _Was schon lange für Autoradios gilt soll nun auch für unsere KCs gelten: Kass
   - Verzeichnisse anlegen.
   - Dateien und Verzeichnisse löschen.  
 	
-## Dinge, die noch in der Planung sind
-- Kompletten Schaltplan zeichnen, da die Schaltung zum großen Teil bisher nur auf dem Steckbrett existiert.
-- Leiterplatte entwerfen und fertigen lassen.
-- Compilierte Dateien hochladen und Anleitung erstellen, wie sie in einen AVR geladen werden können.
+## Ideen und geplante Aktivitäten
+- Anleitung erstellen, wie sie in einen AVR geladen werden können.
 - Möglichkeit implementieren um Einstellungen über ein Menü vorzunehmen und im EEPROM zu speichern.
 - Möglichkeit Dateien und Verzeichnisse zu löschen.
 - Möglichkeit Verzeichnisse mit einem Standardnamen anzulegen (DIR1, DIR2, ...).
@@ -40,7 +38,7 @@ _Was schon lange für Autoradios gilt soll nun auch für unsere KCs gelten: Kass
 - Weitere 8-Bit Computer unterstützen wie Z1013, Poly880 usw.
 
 ## Danksagungen/Thanks/Links
-- [Volker Pohlers für deine sehr informative Seite zum Thema DDR-Computer](https://hc-ddr.hucki.net)
-- [Ulrich Zander für deine sehr informative Seite vor allem zum Thema Z9001](http://www.sax.de/~zander/index2h.html)
+- [Volker Pohlers für seine sehr informative Seite zum Thema DDR-Computer](https://hc-ddr.hucki.net)
+- [Ulrich Zander für seine sehr informative Seite vor allem zum Thema Z9001](http://www.sax.de/~zander/index2h.html)
 - [Elm Chan for your high quality FatFs library](http://elm-chan.org/fsw/ff/00index_e.html)
-- [Peter Fleury für deine LCD Bibliothek und die sehr nützlichen Ausgabefunktionen dazu](http://homepage.hispeed.ch/peterfleury/avr-software.html#libs)
+- [Peter Fleury für seine LCD Bibliothek und die sehr nützlichen Ausgabefunktionen dazu](http://homepage.hispeed.ch/peterfleury/avr-software.html#libs)

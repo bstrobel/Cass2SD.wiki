@@ -1,0 +1,43 @@
+Partlist
+
+Exported from Cass2SD.sch at 07.08.2017 16:08
+
+EAGLE Version 8.2.2 Copyright (c) 1988-2017 Autodesk, Inc.
+
+Assembly variant: 
+
+Part     Value                      Device                     Package                    Library                Sheet
+
+ADP1     SODIAL_MICROSD_SPI_ADAPTER SODIAL_MICROSD_SPI_ADAPTER SODIAL_MICROSD_SPI_ADAPTER BerndAdditionalSymbols 1
+C1       10µ                        CPOL-EUE2.5-7              E2,5-7                     resistor               1
+C2       100n                       C-EU050-025X075            C050-025X075               resistor               1
+C3       100n                       C-EU050-025X075            C050-025X075               resistor               1
+C4       22p                        C-EU050-025X075            C050-025X075               resistor               1
+C5       22p                        C-EU050-025X075            C050-025X075               resistor               1
+C6       100n                       C-EU050-025X075            C050-025X075               resistor               1
+C7       100n                       C-EU050-025X075            C050-025X075               resistor               1
+C8       10µ                        CPOL-EUE2.5-7              E2,5-7                     resistor               1
+C9       100n                       C-EU050-025X075            C050-025X075               resistor               1
+C10      560p                       C-EU050-025X075            C050-025X075               resistor               1
+D1       1N4148DO35-7               1N4148DO35-7               DO35-7                     diode                  1
+D2       1N4148DO35-7               1N4148DO35-7               DO35-7                     diode                  1
+D3       1N4148DO35-7               1N4148DO35-7               DO35-7                     diode                  1
+IC1      MCP1702-5002               MCP1702                    TO92-                      AdditionalSymbols      1
+IC2      ATMEGA328P-PU              ATMEGA328P-PU              DIP254P762X457-28          BerndAdditionalSymbols 1
+IC3      LM358N                     LM358N                     DIL08                      linear                 1
+JP1      PWR                        PINHD-1X2                  1X02                       pinhead                1
+JP2      ISP                        PINHD-2X3                  2X03                       pinhead                1
+JP3      CABEL_TYPE                 JP3Q                       JP3Q                       jumper                 1
+LCD1     LCD_2X16                   LCD_2X16                   HY-1602F                   BerndAdditionalSymbols 1
+Q1       8MHz                       CRYSTALHC49S               HC49/S                     crystal                1
+R1       10k                        R-EU_0207/10               0207/10                    resistor               1
+R2       68k                        R-EU_0207/10               0207/10                    resistor               1
+R3       33k                        R-EU_0207/10               0207/10                    resistor               1
+R4       10k                        R-EU_0207/10               0207/10                    resistor               1
+R5       10k                        R-TRIMM64P                 RTRIM64P                   resistor               1
+R6       1M                         R-EU_0207/10               0207/10                    resistor               1
+R7       15R                        R-EU_0207/10               0207/10                    resistor               1
+R8       270                        R-EU_0207/10               0207/10                    resistor               1
+R9       100k                       R-EU_0207/10               0207/10                    resistor               1
+SW1      EC12E_SW                   EC12E_SW                   ALPS_EC12E_SW              switch-alps            1
+X1       MAB5SH                     MAB5SH                     MAB5SH                     con-hirschmann         1
