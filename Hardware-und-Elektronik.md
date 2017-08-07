@@ -54,7 +54,7 @@ Leider ist kein Statussignal für das Vorhandensein einer Karte im Slot vorhande
 Die abgwinkelte Pfostenleiste habe ich entlötet und durch eine gerade nach unten weisende ersetzt.
 
 #### LCD-Anzeige
-![](Board/LCD160.jpg)
+![](Board/LCD1602.jpg)
 Diese Modul ist ebenfalls für unter 2€ bei Amazon zu finden. Meine Version hat ein blaues Display mit weißer Hintergrundbeleuchtung. Der HD44780-Controller in diesem Display hat den Nachteil, dass er relativ viele Signalleitungen und ein relativ genaues Timing bei der Ansteuerung erfordert (er wurde in den 80er Jahren herausgebracht). Im vorliegenden Fall sind die I/O-Ports am µC jedoch nicht knapp, so dass das hier keine Einschränkung darstellt.
 
 ## Schaltplan
