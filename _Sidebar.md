@@ -6,3 +6,4 @@
 - Implementierung/Planung
   - [Dateiformate](Dateiformate)
   - [Benutzeroberfläche](Benutzeroberfläche)
+  - [Hardware und Elektronik][Hardware-und-Elektronik]
