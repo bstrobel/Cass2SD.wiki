@@ -1,4 +1,5 @@
 # Inhalt
+- [Schaltplan](#schaltplan)
 - [Spannungsversorgung](#Spannungsversorgung)
 - [Analogteil](#analogteil)
   - [Eingang](#eingang)
@@ -10,8 +11,11 @@
     - [I/O-Ports](#io-ports)
   - [MicroSD-Card-Modul](#microsd-card-modul)
   - [LCD-Anzeige](#lcd-anzeige)
-- [Schaltplan](#schaltplan)
 - [Leiterplattenlayout](#leiterplattenlayout)
+
+# Schaltplan
+Die Schaltplan-Datei befindet sich im Code-Bereich im Eagle-Verzeichnis.
+[![](Board/Cass2SD_schematic.png)](Board/Cass2SD_schematic.png)
 
 # Spannungsversorgung
 Die gesamte Schaltung wird mit einer Spannung von 5V versorgt. Da ich die KCs nicht verändern möchte und die Schaltung auch zum Beispiel am KC85/3 funktionieren soll, der seine internen Spannungen nicht über einen Userport zur Verfügung stellt, wie der Z9001, habe ich mich für eine externe Versorgung entschieden. Ich benutze dafür ein altes Steckernetzteil das etwa 8V relativ glatten Gleichstrom mit bis bis zu 300mA liefert.
@@ -78,10 +82,6 @@ Die abgewinkelte Pfostenleiste habe ich entfernt und durch eine gerade nach unte
 Diese Modul ist ebenfalls für unter 2€ bei Amazon zu finden. Meine Version hat ein blaues Display mit weißer Hintergrundbeleuchtung. Der HD44780-Controller in diesem Display hat den Nachteil, dass er relativ viele Signalleitungen erfordert. Im vorliegenden Fall sind die I/O-Ports am µC jedoch nicht knapp, so dass das hier keine Einschränkung darstellt.
 
 Ferner ist ein recht genaues Timing bei der Initialisierung notwendig. Dies funktioniert jedoch sehr zuverlässig mit der verwendeten Bibliothek von Peter Fleury.
-
-# Schaltplan
-Die Schaltplan-Datei befindet sich im Code-Bereich im Eagle-Verzeichnis.
-[![](Board/Cass2SD_schematic.png)](Board/Cass2SD_schematic.png)
 
 # Leiterplattenlayout
 Die Board-Datei befindet sich im Code-Bereich im Eagle-Verzeichnis.
