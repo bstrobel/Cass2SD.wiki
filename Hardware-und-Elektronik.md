@@ -79,7 +79,9 @@ Die abgewinkelte Pfostenleiste habe ich entfernt und durch eine gerade nach unte
 
 ## LCD-Anzeige
 ![](Board/LCD1602.jpg)
-Diese Modul ist ebenfalls für unter 2€ bei Amazon zu finden. Meine Version hat ein blaues Display mit weißer Hintergrundbeleuchtung. Der HD44780-Controller in diesem Display hat den Nachteil, dass er relativ viele Signalleitungen erfordert. Im vorliegenden Fall sind die I/O-Ports am µC jedoch nicht knapp, so dass das hier keine Einschränkung darstellt.
+Dieses Modul ist ebenfalls für unter 2€ bei Amazon zu finden. Meine Version hat ein blaues Display mit weißer Hintergrundbeleuchtung.
+
+Der HD44780-Controller in diesem Display hat den Nachteil, dass er relativ viele Signalleitungen erfordert. Im vorliegenden Fall sind die I/O-Ports am µC jedoch nicht knapp, so dass das hier keine Einschränkung darstellt.
 
 Ferner ist ein recht genaues Timing bei der Initialisierung notwendig. Dies funktioniert jedoch sehr zuverlässig mit der verwendeten Bibliothek von Peter Fleury.
 
