@@ -3,7 +3,7 @@
 - [Analogteil](#analogteil)
   - [Eingang](#eingang)
   - [Ausgang](#ausgang)
-  - [Anschluss an Dioden-DIN-Buchse](#Anschluss-an-Dioden-DIN-Buchse)
+  - [Anschluss an Dioden-DIN-Buchse](#anschluss-an-dioden-din-buchse)
 - [Digitalteil](#digitalteil)
   - [Microcontroller Atmel ATmega 328P](#microcontroller-atmel-atmega-328p)
     - [Takterzeugung](#takterzeugung)
