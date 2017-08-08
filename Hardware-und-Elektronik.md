@@ -1,17 +1,17 @@
 # Inhalt
 - [Spannungsversorgung](#Spannungsversorgung)
-- [Analogteil](#Analogteil)
-  - [Eingang](#Eingang)
-  - [Ausgang](#Ausgang)
+- [Analogteil](#analogteil)
+  - [Eingang](#eingang)
+  - [Ausgang](#ausgang)
   - [Anschluss an Dioden-DIN-Buchse](#Anschluss-an-Dioden-DIN-Buchse)
-- [Digitalteil](#Digitalteil)
-  - [Microcontroller Atmel ATmega 328P](#Microcontroller-Atmel-ATmega-328P)
-    - [Takterzeugung](#Takterzeugung)
-    - [I/O-Ports](#IO-Ports)
-  - [MicroSD-Card-Modul](#MicroSD-Card-Modul)
-  - [LCD-Anzeige](#LCD-Anzeige)
-- [Schaltplan](#Schaltplan)
-- [Leiterplattenlayout](#Leiterplattenlayout)
+- [Digitalteil](#digitalteil)
+  - [Microcontroller Atmel ATmega 328P](#microcontroller-atmel-atmega-328p)
+    - [Takterzeugung](#takterzeugung)
+    - [I/O-Ports](#io-ports)
+  - [MicroSD-Card-Modul](#microsd-card-modul)
+  - [LCD-Anzeige](#lcd-anzeige)
+- [Schaltplan](#schaltplan)
+- [Leiterplattenlayout](#leiterplattenlayout)
 
 # Spannungsversorgung
 Die gesamte Schaltung wird mit einer Spannung von 5V versorgt. Da ich die KCs nicht verändern möchte und die Schaltung auch zum Beispiel am KC85/3 funktionieren soll, der seine internen Spannungen nicht über einen Userport zur Verfügung stellt, wie der Z9001, habe ich mich für eine externe Versorgung entschieden. Ich benutze dafür ein altes Steckernetzteil das etwa 8V relativ glatten Gleichstrom mit bis bis zu 300mA liefert.
