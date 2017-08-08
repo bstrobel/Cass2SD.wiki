@@ -1,6 +1,6 @@
 - [Startseite](Home)
 - **Aufbau und Bedienung**
-  - Hinweise zum Aufbau der Schaltung und Programmierung des µC
+  - Hinweise zum Aufbau der Schaltung
   - Bedienung
 - **Untersuchung zu den technischen Anforderungen**
   - [Schaltungstechnik der Kassettenports der KCs](Schaltungstechnik-der-Kassettenports-der-KCs)
