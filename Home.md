@@ -6,8 +6,7 @@ _Was schon lange für Autoradios gilt soll nun auch für unsere KCs gelten: Kass
 ## Eigenschaften und Ziele des Projekts
 
 - Der alte Kassettenrecorder soll komplett ersetzt werden, ohne dass Veränderungen an den Computern vorgenommen werden müssen.
-- Die Benutzeroberfläche soll einfach und bequem zu handhaben sein. Es sollen aber auch alle relevanten Funktionen und Informationen
-  zur Verfügung stehen.
+- Die Benutzeroberfläche soll einfach und bequem zu handhaben sein. Es sollen aber auch alle relevanten Funktionen und Informationen zur Verfügung stehen.
 - Getestet wurde mit meinen beiden KCs, einem Z9001 (KC85/1.10) und einem KC85/3.
 - Das Projekt wurde mit in meinem Bastelfundus vorhandenen Teilen umgesetzt, als da wären:
   - 8-bit Microcontroller ATMEL ATMega328P-PU
@@ -18,24 +17,15 @@ _Was schon lange für Autoradios gilt soll nun auch für unsere KCs gelten: Kass
   - MCP1702-5002 Festspannungsregler im TO-92 Gehäuse
   - ALPS Drehimpulsgeber mit Taster in der Drehachse aus der EC11 Serie
 - Als IDE habe ich AtmelStudio 7 und als Compiler den mitgelieferten avr-gcc genutzt.
-- Programmiert und debugt habe ich den Atmel mit einem AVR Dragon.
+- Programmiert und debuggt habe ich den Atmel mit einem AVR Dragon.
 - Programmiersprache ist C.
-- Benutzte OpenSource-Bibliotheken - _meinen allerherzlichsten Dank an die Autoren, ohne deren Arbeit mein Projekt wohl nicht möglich gewesen wäre_:
+- Benutzte OpenSource-Bibliotheken:
   - Für die LCD-Anzeige-Routinen habe ich [die Bibliothek von Peter Fleury](http://homepage.hispeed.ch/peterfleury/avr-software.html#libs)  verwendet.
   - Für die FAT- und SD-Karten-SPI-Schnittstelle benutze ich die [FatFs-Bibliothek von Elm Chan](http://elm-chan.org/fsw/ff/00index_e.html)
 - Was nicht geht:
-  - Dateiliste sortieren. Der AVR hat einfach nicht genug Hauptspeicher dafür. Die Dateien werden genau in der
-    Reihenfolge angezeigt, in der sie in der FAT gespeichert sind.
+  - Dateiliste sortieren. Der AVR hat einfach nicht genug Hauptspeicher dafür (nur 2kByte!). Die Dateien werden genau in der Reihenfolge angezeigt, in der sie in der FAT gespeichert sind.
   - Verzeichnisse anlegen.
   - Dateien und Verzeichnisse löschen.  
-	
-## Ideen und geplante Aktivitäten
-- Anleitung erstellen, wie sie in einen AVR geladen werden können.
-- Möglichkeit implementieren um Einstellungen über ein Menü vorzunehmen und im EEPROM zu speichern.
-- Möglichkeit Dateien und Verzeichnisse zu löschen.
-- Möglichkeit Verzeichnisse mit einem Standardnamen anzulegen (DIR1, DIR2, ...).
-- Noch mehr Details aus dem FCB anzeigen (Anfangs-, End-, Startadresse usw.).
-- Weitere 8-Bit Computer unterstützen wie Z1013, Poly880 usw.
 
 ## Danksagungen/Thanks/Links
 - [Volker Pohlers für seine sehr informative Seite zum Thema DDR-Computer](https://hc-ddr.hucki.net)
